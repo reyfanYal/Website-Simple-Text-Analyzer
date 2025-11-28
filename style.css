@@ -1,0 +1,120 @@
+/* --- SETUP UTAMA (Nuansa Akademis Cerah) --- */
+
+/* Mengubah latar belakang utama aplikasi menjadi paling terang */
+.stApp {
+    background-color: #F2F3F4; /* Warna 5 */
+    color: #1C212D; /* Warna 1 - Warna teks utama */
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Font yang bersih dan profesional */
+}
+
+/* Kustomisasi Judul */
+h1 {
+    color: #1C212D; /* Warna 1 */
+    font-weight: 700; /* Tebal */
+    text-align: center;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    /* Menambahkan garis bawah bergaya akademis */
+    border-bottom: 3px solid #A3BCC7; /* Warna 3 */
+}
+
+/* --- KOTAK INPUT (Text Area) --- */
+
+/* Label di atas kotak input */
+.stTextArea label p {
+    font-size: 1.2rem;
+    color: #1C212D;
+    font-weight: 600;
+}
+
+/* Kotak tempat mengetik */
+.stTextArea textarea {
+    background-color: #FFFFFF; /* Putih bersih agar fokus saat ngetik */
+    border: 2px solid #DCE1E3; /* Warna 4 - border halus */
+    border-radius: 8px; /* Sudut sedikit melengkung */
+    color: #1C212D;
+    box-shadow: none;
+    transition: all 0.3s ease; /* Efek transisi halus */
+}
+
+/* Saat kotak input diklik (fokus) */
+.stTextArea textarea:focus {
+    border-color: #A3BCC7; /* Warna 3 - Highlight saat aktif */
+    box-shadow: 0 0 0 3px rgba(163, 188, 199, 0.3); /* Efek "glow" halus */
+}
+
+/* --- TOMBOL (Button) --- */
+
+/* Kustomisasi tombol "Mulai Analisis" */
+.stButton button {
+    background-color: #A3BCC7; /* Warna 3 - Warna aksen utama */
+    color: #1C212D; /* Teks gelap agar kontras */
+    border: none;
+    border-radius: 6px;
+    padding: 0.8rem 2rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    width: 100%; /* Tombol dibuat lebar penuh */
+    transition: all 0.3s ease;
+}
+
+/* Efek saat mouse diarahkan ke tombol (Hover) */
+.stButton button:hover {
+    background-color: #8C9196; /* Warna 2 - Berubah jadi abu medium */
+    color: #FFFFFF; /* Teks jadi putih */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sedikit bayangan */
+}
+
+/* --- KOTAK OUTPUT (st.info) --- */
+
+/* Ini bagian tricky. Kita menimpa style bawaan Streamlit
+   agar kotak info sesuai palet kita.
+*/
+div[data-baseweb="alert"] {
+    background-color: #DCE1E3 !important; /* Warna 4 - Latar belakang abu pucat */
+    border: 1px solid #A3BCC7 !important; /* Warna 3 - Border biru baja */
+    color: #1C212D !important; /* Warna 1 - Teks gelap */
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+/* Ikon di dalam kotak info */
+div[data-baseweb="alert"] svg {
+    color: #1C212D !important; /* Mengubah warna ikon jadi gelap */
+}
+
+/* --- KOTAK INPUT (Text Area) YANG SUDAH DIPERBAIKI --- */
+
+/* Label di atas kotak input */
+.stTextArea label p {
+    font-size: 1.2rem;
+    color: #1C212D;
+    font-weight: 600;
+}
+
+/* Kotak tempat mengetik */
+.stTextArea textarea {
+    background-color: #FFFFFF; /* Background Putih */
+    color: #1C212D; /* Warna teks yang kamu ketik (Gelap) */
+    
+    /* INI SOLUSINYA: */
+    caret-color: #1C212D; /* Warna garis kedip-kedip '|' jadi gelap */
+    cursor: text; /* Memastikan mouse berubah jadi ikon teks saat dihover */
+    
+    border: 2px solid #DCE1E3; 
+    border-radius: 8px; 
+    transition: all 0.3s ease; 
+}
+
+/* Mengatur warna Placeholder (Teks "Tempelkan esai...") */
+.stTextArea textarea::placeholder {
+    color: #8C9196; /* Abu-abu medium, kontras dengan putih */
+    opacity: 1; /* Memastikan tidak transparan di browser tertentu */
+}
+
+/* Saat kotak input diklik (fokus) */
+.stTextArea textarea:focus {
+    border-color: #A3BCC7; /* Highlight biru saat mengetik */
+    box-shadow: 0 0 0 3px rgba(163, 188, 199, 0.3);
+    outline: none; /* Hilangkan garis biru bawaan browser */
+}
