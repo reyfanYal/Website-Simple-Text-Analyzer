@@ -1,120 +1,107 @@
-/* --- SETUP UTAMA (Nuansa Akademis Cerah) --- */
 
-/* Mengubah latar belakang utama aplikasi menjadi paling terang */
 .stApp {
-    background-color: #F2F3F4; /* Warna 5 */
-    color: #1C212D; /* Warna 1 - Warna teks utama */
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Font yang bersih dan profesional */
+    background-color: #F2F3F4; 
+    color: #1C212D; */
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
 }
 
-/* Kustomisasi Judul */
+
 h1 {
-    color: #1C212D; /* Warna 1 */
-    font-weight: 700; /* Tebal */
+    color: #1C212D; 
+    font-weight: 700; 
     text-align: center;
     padding-bottom: 15px;
     margin-bottom: 30px;
-    /* Menambahkan garis bawah bergaya akademis */
-    border-bottom: 3px solid #A3BCC7; /* Warna 3 */
+    border-bottom: 3px solid #A3BCC7; 
 }
 
-/* --- KOTAK INPUT (Text Area) --- */
-
-/* Label di atas kotak input */
 .stTextArea label p {
     font-size: 1.2rem;
     color: #1C212D;
     font-weight: 600;
 }
 
-/* Kotak tempat mengetik */
 .stTextArea textarea {
-    background-color: #FFFFFF; /* Putih bersih agar fokus saat ngetik */
-    border: 2px solid #DCE1E3; /* Warna 4 - border halus */
-    border-radius: 8px; /* Sudut sedikit melengkung */
+    background-color: #FFFFFF; 
+    border: 2px solid #DCE1E3;
+    border-radius: 8px; 
     color: #1C212D;
     box-shadow: none;
-    transition: all 0.3s ease; /* Efek transisi halus */
+    transition: all 0.3s ease; 
 }
 
-/* Saat kotak input diklik (fokus) */
+
 .stTextArea textarea:focus {
-    border-color: #A3BCC7; /* Warna 3 - Highlight saat aktif */
-    box-shadow: 0 0 0 3px rgba(163, 188, 199, 0.3); /* Efek "glow" halus */
+    border-color: #A3BCC7; 
+    box-shadow: 0 0 0 3px rgba(163, 188, 199, 0.3); 
 }
 
-/* --- TOMBOL (Button) --- */
 
-/* Kustomisasi tombol "Mulai Analisis" */
+
+
 .stButton button {
-    background-color: #A3BCC7; /* Warna 3 - Warna aksen utama */
-    color: #1C212D; /* Teks gelap agar kontras */
+    background-color: #A3BCC7; 
+    color: #1C212D; 
     border: none;
     border-radius: 6px;
     padding: 0.8rem 2rem;
     font-weight: 700;
     letter-spacing: 0.5px;
-    width: 100%; /* Tombol dibuat lebar penuh */
+    width: 100%; 
     transition: all 0.3s ease;
 }
 
-/* Efek saat mouse diarahkan ke tombol (Hover) */
+
 .stButton button:hover {
-    background-color: #8C9196; /* Warna 2 - Berubah jadi abu medium */
-    color: #FFFFFF; /* Teks jadi putih */
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sedikit bayangan */
+    background-color: #8C9196; 
+    color: #FFFFFF; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
 }
 
-/* --- KOTAK OUTPUT (st.info) --- */
 
-/* Ini bagian tricky. Kita menimpa style bawaan Streamlit
-   agar kotak info sesuai palet kita.
-*/
+
 div[data-baseweb="alert"] {
-    background-color: #DCE1E3 !important; /* Warna 4 - Latar belakang abu pucat */
-    border: 1px solid #A3BCC7 !important; /* Warna 3 - Border biru baja */
-    color: #1C212D !important; /* Warna 1 - Teks gelap */
+    background-color: #DCE1E3 !important; 
+    border: 1px solid #A3BCC7 !important; 
+    color: #1C212D !important; 
     border-radius: 8px;
     padding: 1rem;
 }
 
-/* Ikon di dalam kotak info */
+
 div[data-baseweb="alert"] svg {
-    color: #1C212D !important; /* Mengubah warna ikon jadi gelap */
+    color: #1C212D !important;
 }
 
-/* --- KOTAK INPUT (Text Area) YANG SUDAH DIPERBAIKI --- */
 
-/* Label di atas kotak input */
 .stTextArea label p {
     font-size: 1.2rem;
     color: #1C212D;
     font-weight: 600;
 }
 
-/* Kotak tempat mengetik */
+
 .stTextArea textarea {
-    background-color: #FFFFFF; /* Background Putih */
-    color: #1C212D; /* Warna teks yang kamu ketik (Gelap) */
+    background-color: #FFFFFF; 
+    color: #1C212D; 
     
-    /* INI SOLUSINYA: */
-    caret-color: #1C212D; /* Warna garis kedip-kedip '|' jadi gelap */
-    cursor: text; /* Memastikan mouse berubah jadi ikon teks saat dihover */
+  
+    caret-color: #1C212D; 
+    cursor: text;
     
     border: 2px solid #DCE1E3; 
     border-radius: 8px; 
     transition: all 0.3s ease; 
 }
 
-/* Mengatur warna Placeholder (Teks "Tempelkan esai...") */
 .stTextArea textarea::placeholder {
-    color: #8C9196; /* Abu-abu medium, kontras dengan putih */
-    opacity: 1; /* Memastikan tidak transparan di browser tertentu */
+    color: #8C9196;
+    opacity: 1; 
 }
 
-/* Saat kotak input diklik (fokus) */
+
 .stTextArea textarea:focus {
-    border-color: #A3BCC7; /* Highlight biru saat mengetik */
+    border-color: #A3BCC7; 
     box-shadow: 0 0 0 3px rgba(163, 188, 199, 0.3);
-    outline: none; /* Hilangkan garis biru bawaan browser */
+    outline: none; 
 }
