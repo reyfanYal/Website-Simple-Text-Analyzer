@@ -105,3 +105,22 @@ div[data-baseweb="alert"] svg {
     box-shadow: 0 0 0 3px rgba(163, 188, 199, 0.3);
     outline: none; 
 }
+
+.warning-box {
+    background-color: #F2F3F4; /* Warna 5 - Latar sangat terang */
+    border: 2px solid #8C9196; /* Warna 2 - Abu medium */
+    border-left: 8px solid #8C9196; /* Garis tebal di kiri untuk penekanan */
+    color: #1C212D; /* Warna 1 - Teks gelap */
+    padding: 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Jarak antara ikon dan teks */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Bayangan sangat halus */
+}
+
+/* Mempercantik ikon peringatan jika pakai emoji */
+.warning-icon {
+    font-size: 1.5rem;
+}
